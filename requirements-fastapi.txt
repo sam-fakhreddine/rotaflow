@@ -1,5 +1,5 @@
 fastapi==0.166.0
-uvicorn==0.55.0
+uvicorn==0.56.0
 python-multipart==0.0.34
 passlib[bcrypt]==1.9.6
 python-jose[cryptography]==3.4.0
